@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <defs>
+    <radialGradient id="ag" cx="32%" cy="62%" r="60%">
+      <stop offset="0%" stop-color="#d4722a" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#190e09" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#080808"/>
+  <rect width="1200" height="760" fill="url(#ag)"/>
+  <rect x="88" y="96" width="1024" height="568" rx="14" fill="#101012" fill-opacity="0.9" stroke="#2a2a2e" stroke-width="1.5"/>
+  <text x="132" y="160" fill="#e5975c" font-family="system-ui, sans-serif" font-size="13" letter-spacing="4">ACADEMIC &amp; PROGRAMMING LABS // AKTU B.TECH AIML</text>
+  <text x="132" y="216" fill="#f5f5f5" font-family="system-ui, sans-serif" font-weight="700" font-size="44" letter-spacing="2">DSA · PYTHON · AI/ML FOUNDATIONS</text>
+  <!-- Graph nodes visualization -->
+  <g stroke="#e5975c" stroke-opacity="0.45" stroke-width="1.5">
+    <line x1="250" y1="360" x2="480" y2="300"/>
+    <line x1="250" y1="360" x2="480" y2="460"/>
+    <line x1="480" y1="300" x2="740" y2="380"/>
+    <line x1="480" y1="460" x2="740" y2="380"/>
+    <line x1="740" y1="380" x2="960" y2="320"/>
+    <line x1="740" y1="380" x2="960" y2="470"/>
+  </g>
+  <g fill="#121215" stroke="#c41e22" stroke-width="2">
+    <circle cx="250" cy="360" r="24"/>
+    <circle cx="480" cy="300" r="24"/>
+    <circle cx="480" cy="460" r="24"/>
+    <circle cx="740" cy="380" r="28"/>
+    <circle cx="960" cy="320" r="22"/>
+    <circle cx="960" cy="470" r="22"/>
+  </g>
+  <text x="132" y="596" fill="#a0a0a0" font-family="monospace" font-size="16">C · Python · Data Structures &amp; Algorithms · NumPy · Pandas · Matplotlib</text>
+</svg>

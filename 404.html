@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Scene Not Found | Sahil Razza</title>
+  <meta name="theme-color" content="#080808">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles/app.css">
+  <style>
+    body {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at 50% 45%, rgba(196, 30, 34, 0.2), rgba(8, 8, 8, 0.96) 55%),
+        #080808;
+      text-align: center;
+    }
+    .nf { max-width: 560px; display: grid; gap: 16px; justify-items: center; }
+    .nf__code {
+      margin: 0;
+      font-family: var(--disp);
+      font-size: clamp(72px, 16vw, 150px);
+      line-height: .9;
+      color: var(--ink-hot);
+      letter-spacing: .04em;
+    }
+    .nf__title {
+      margin: 0;
+      font-family: var(--ui);
+      font-size: 16px;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+    }
+    .nf__copy { margin: 0; color: var(--muted); line-height: 1.6; font-size: 14.5px; }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <p class="nf__code">404</p>
+    <h1 class="nf__title">Scene Not Found</h1>
+    <p class="nf__copy">
+      The requested frame does not exist in Sahil Razza's portfolio. Return to the main cinematic stage.
+    </p>
+    <a class="btn btn--primary" href="index.html">Return to Home</a>
+  </main>
+</body>
+</html>

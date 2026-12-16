@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <defs>
+    <radialGradient id="pg" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#c41e22" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#170608" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#080808"/>
+  <rect width="1200" height="760" fill="url(#pg)"/>
+  <circle cx="600" cy="380" r="240" fill="none" stroke="#c41e22" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="600" cy="380" r="180" fill="none" stroke="#f5f5f5" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="10 14"/>
+  <text x="600" y="345" text-anchor="middle" fill="#c41e22" font-family="system-ui, sans-serif" font-size="13" letter-spacing="6">WEBGL2 // GLSL COMPOSITOR</text>
+  <text x="600" y="415" text-anchor="middle" fill="#f5f5f5" font-family="system-ui, sans-serif" font-weight="700" font-size="56" letter-spacing="8">SAHIL RAZZA</text>
+  <text x="600" y="458" text-anchor="middle" fill="#a0a0a0" font-family="system-ui, sans-serif" font-size="15" letter-spacing="4">CINEMATIC DIGITAL IDENTITY · 2026–2029</text>
+</svg>

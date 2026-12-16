@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="hEmber" cx="50%" cy="52%" r="52%">
+      <stop offset="0%" stop-color="#8c1116" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#200507" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="#080808"/>
+  <rect width="1920" height="1080" fill="url(#hEmber)"/>
+  <circle cx="960" cy="540" r="340" fill="none" stroke="#c41e22" stroke-opacity="0.18" stroke-width="1.5"/>
+  <circle cx="960" cy="540" r="440" fill="none" stroke="#f5f5f5" stroke-opacity="0.05" stroke-width="1"/>
+</svg>

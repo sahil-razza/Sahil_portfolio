@@ -1,0 +1,16 @@
+SAHIL RAZZA — RESUME PLACEHOLDER
+=================================
+Status: Resume coming soon.
+
+Owner: Sahil Razza
+Degree: Bachelor of Technology (B.Tech) — Artificial Intelligence and Machine Learning
+University: Dr. A. P. J. Abdul Kalam Technical University (AKTU)
+Expected Graduation: 2029
+Location: Lucknow, Uttar Pradesh, India
+
+INTEGRATION INSTRUCTIONS
+------------------------
+When the official resume PDF is ready:
+1. Place the PDF file at: assets/documents/resume.pdf
+2. Open src/config/assets.js and set RESUME_AVAILABLE: true
+   (The website also probes assets/documents/resume.pdf automatically.)

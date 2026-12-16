@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en" class="is-booting">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sahil Razza | Aspiring AI/ML Engineer &amp; Software Developer</title>
+  <meta name="description" content="Explore the portfolio of Sahil Razza, a B.Tech Artificial Intelligence and Machine Learning student passionate about software development, AI, machine learning, and innovative digital products.">
+  <meta name="author" content="Sahil Razza">
+  <meta name="theme-color" content="#080808">
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sahil Razza | Aspiring AI/ML Engineer &amp; Software Developer">
+  <meta property="og:description" content="Explore the portfolio of Sahil Razza, a B.Tech Artificial Intelligence and Machine Learning student at Dr. A. P. J. Abdul Kalam Technical University (AKTU).">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sahil Razza | Aspiring AI/ML Engineer &amp; Software Developer">
+  <meta name="twitter:description" content="B.Tech AIML student at Dr. A. P. J. Abdul Kalam Technical University (AKTU), building practical digital products and AI/ML foundations.">
+  <meta name="twitter:image" content="assets/images/og-image.png">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/oswald-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/oswald-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="src/styles/app.css">
+  <link rel="stylesheet" href="src/styles/scenes.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sahil Razza",
+    "jobTitle": "Aspiring AI/ML Engineer & Software Developer",
+    "email": "mailto:sahilrazza670@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lucknow",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Dr. A. P. J. Abdul Kalam Technical University (AKTU)"
+    },
+    "sameAs": [
+      "https://github.com/sahil-razza",
+      "https://www.linkedin.com/in/sahil-razza-9a473a382/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#about" data-nav>Skip to main content</a>
+
+  <h1 class="sr-only">Sahil Razza — Aspiring AI/ML Engineer, Software Developer, B.Tech AIML Student at Dr. A. P. J. Abdul Kalam Technical University (AKTU).</h1>
+
+  <!-- ====================================================================
+       PERSISTENT NAVIGATION
+       ==================================================================== -->
+  <header class="hdr" id="hdr">
+    <svg class="hdr__rule" id="hdrRule" aria-hidden="true" preserveAspectRatio="none">
+      <polyline id="hdrRulePath" fill="none" stroke="currentColor" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+    </svg>
+
+    <a class="hdr__mark" href="#hero" data-nav aria-label="Sahil Razza, home">
+      <span class="mark-word">SAHIL RAZZA</span>
+    </a>
+
+    <span class="hdr__div" aria-hidden="true"></span>
+
+    <p class="hdr__roles" aria-hidden="true">
+      <span>AI / ML</span><span>Software</span><span>B.Tech AIML</span>
+    </p>
+
+    <nav class="hdr__nav" aria-label="Primary">
+      <ul>
+        <li><a href="#hero" class="is-active" data-nav>Home</a></li>
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#projects" data-nav>Projects</a></li>
+        <li><a href="#skills" data-nav>Skills</a></li>
+        <li><a href="#journey" data-nav>Journey</a></li>
+        <li><a href="#resume" data-nav>Resume</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hdr__meta" aria-hidden="true">
+      <span class="hdr__metaLabel">Portfolio — 2026–2029</span>
+      <span class="hdr__pips"><i></i><i></i><i></i></span>
+    </div>
+
+    <button class="hdr__burger" id="burger" aria-expanded="false" aria-controls="menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      <span class="sr-only">Toggle navigation menu</span>
+    </button>
+    <span class="hdr__progress" aria-hidden="true"></span>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Primary, mobile" hidden>
+    <ul>
+      <li><a href="#hero" class="is-active" data-nav>Home</a></li>
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#projects" data-nav>Projects</a></li>
+      <li><a href="#skills" data-nav>Skills</a></li>
+      <li><a href="#journey" data-nav>Journey</a></li>
+      <li><a href="#resume" data-nav>Resume</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ul>
+    <p class="menu__tag">••• Welcome to my world •••</p>
+  </nav>
+
+  <!-- ====================================================================
+       SCENE 01 — CINEMATIC HERO STAGE
+       ==================================================================== -->
+  <div class="stage-wrap" id="hero" aria-label="Opening cinematic stage">
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <img class="fallback-poster" src="assets/images/sahil-video-poster.jpg" alt="Sahil Razza" decoding="async">
+    <div class="fallback-wordmark" aria-hidden="true">SAHIL RAZZA</div>
+
+    <div class="furniture" aria-hidden="true">
+      <p class="welcome" id="welcome">
+        <b class="welcome__dots">•••</b>
+        <span class="welcome__text">Welcome to my world</span>
+        <b class="welcome__dots">•••</b>
+      </p>
+
+      <p class="chip chip--left" id="chipLeft"><span>•B.Tech AIML · AKTU•</span></p>
+      <p class="chip chip--right" id="chipRight"><span>•Lucknow · 2029•</span></p>
+
+      <div class="arrows arrows--l" id="arrowsL"></div>
+      <div class="arrows arrows--r" id="arrowsR"></div>
+      <div class="grid-dots grid-dots--br" id="dotsBR"></div>
+    </div>
+
+    <div class="hero-hud">
+      <p class="hero-hud__roles">
+        <span>Aspiring AI/ML Engineer</span>
+        <span>Software Developer</span>
+        <span>Technology Enthusiast</span>
+      </p>
+      <p class="hero-hud__copy">
+        Building ideas into meaningful digital experiences through code, creativity, and intelligent technology.
+      </p>
+      <div class="hero-hud__actions">
+        <a class="btn btn--primary" href="#about" data-nav>EXPLORE MY WORLD</a>
+        <a class="btn" href="#projects" data-nav>VIEW PROJECTS</a>
+        <a class="btn" href="assets/documents/Sahil-Razza-Resume.pdf" download="Sahil-Razza-Resume.pdf" id="heroResumeBtn">DOWNLOAD RESUME</a>
+      </div>
+      <div class="hero-hud__socials" aria-label="Social links">
+        <a href="https://github.com/sahil-razza" target="_blank" rel="noopener noreferrer" aria-label="Sahil Razza on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.13c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/sahil-razza-9a473a382/" target="_blank" rel="noopener noreferrer" aria-label="Sahil Razza on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+          LinkedIn
+        </a>
+        <a href="mailto:sahilrazza670@gmail.com" aria-label="Email Sahil Razza">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+          Email
+        </a>
+      </div>
+      <a class="hero-scrollCue" href="#about" data-nav aria-label="Scroll down to About section">
+        <span>Scroll Down</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot__bar"><i id="bootFill"></i></div>
+  </div>
+
+  <!-- ====================================================================
+       DOCUMENT FLOW — SCENES 02 THROUGH 10
+       ==================================================================== -->
+  <main class="flow" id="main-flow">
+    <div class="hero-spacer" aria-hidden="true"></div>
+
+    <!-- SCENE 02: MY DIGITAL UNIVERSE & ABOUT ME -->
+    <section class="universe" id="about" aria-labelledby="universeTitle">
+      <div class="universe__pin">
+        <canvas id="universeStage" aria-hidden="true"></canvas>
+
+        <div class="universe__content">
+          <div class="universe__intro">
+            <header>
+              <p class="scene-kicker">Scene 02 // Digital Identity &amp; Universe</p>
+              <h2 class="scene-heading" id="universeTitle">WELCOME TO MY WORLD</h2>
+            </header>
+
+            <div class="universe__bio">
+              <p>
+                I am Sahil Razza, a B.Tech student specializing in Artificial Intelligence and Machine Learning at Dr. A. P. J. Abdul Kalam Technical University (AKTU). I am passionate about software development, artificial intelligence, problem-solving, and building innovative digital products.
+              </p>
+              <p>
+                I believe in learning through practical implementation rather than just theoretical knowledge. I enjoy transforming ideas into functional applications, continuously improving my analytical thinking, and experimenting with modern technologies to build intelligent software solutions that make everyday life easier.
+              </p>
+            </div>
+
+            <div class="portrait-frame">
+              <div class="portrait-pair">
+                <div class="portrait-frame__media">
+                  <img id="profilePortraitImg" src="assets/images/sahil-profile.jpg" alt="Sahil Razza standing portrait in black suit" loading="lazy" decoding="async">
+                </div>
+                <div class="portrait-frame__media">
+                  <img id="aboutPortraitImg" src="assets/images/sahil-about.jpg" alt="Sahil Razza portrait in black suit" loading="lazy" decoding="async">
+                </div>
+              </div>
+              <div class="portrait-frame__meta">
+                <span class="portrait-frame__tag">Verified Identity // Lucknow, India</span>
+                <strong class="portrait-frame__name">Sahil Razza</strong>
+                <p class="portrait-frame__edu">
+                  B.Tech Artificial Intelligence &amp; Machine Learning<br>
+                  Dr. A. P. J. Abdul Kalam Technical University (AKTU)<br>
+                  Lucknow, Uttar Pradesh, India · Expected Graduation 2029
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="universe__orbit">
+            <p class="scene-kicker">Interactive Domain Constellation</p>
+            <div class="universe__nodes" id="universeNodes" role="group" aria-label="Core technology domains"></div>
+            <div class="universe__focus" aria-live="polite">
+              <span class="universe__focusCode" id="universeFocusCode">01 // CORE</span>
+              <strong class="universe__focusTitle" id="universeFocusTitle">Artificial Intelligence</strong>
+              <p class="universe__focusNote" id="universeFocusNote">Exploring intelligent reasoning, search, and foundational AI paradigms.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 03: MY JOURNEY (INTERACTIVE CLOCK TIMELINE) -->
+    <section class="chrono" id="journey" aria-labelledby="journeyTitle">
+      <div class="chrono__pin">
+        <canvas id="chronoStage" aria-hidden="true"></canvas>
+
+        <div class="chrono__head">
+          <p class="scene-kicker">Scene 03 // 2024 – 2029</p>
+          <h2 class="chrono__title" id="journeyTitle">MY JOURNEY</h2>
+        </div>
+
+        <p class="chrono__hint" aria-hidden="true">Move across the arc or select a node</p>
+
+        <div class="chrono__deck" id="chronoDeck"></div>
+
+        <div class="chrono__detail" id="chronoDetail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- SCENE 04: PROJECT UNIVERSE -->
+    <section class="gallery" id="projects" aria-labelledby="projectsTitle">
+      <canvas id="galleryStage" aria-hidden="true"></canvas>
+      <div class="scene-shell gallery__inner">
+        <header data-reveal>
+          <p class="scene-kicker">Scene 04 // Project Universe</p>
+          <h2 class="scene-heading" id="projectsTitle">THINGS I'M BUILDING</h2>
+          <p class="scene-lead">
+            Selected software systems, full-stack architectures, and foundational engineering labs. Select any project panel to inspect its problem statement, architecture, and technology stack.
+          </p>
+        </header>
+
+        <div class="gallery__world">
+          <div class="gallery__deck" id="galleryDeck"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 05: TECHNICAL SKILLS -->
+    <section class="skills" id="skills" aria-labelledby="skillsTitle">
+      <div class="scene-shell">
+        <header data-reveal>
+          <p class="scene-kicker">Scene 05 // Honest Technical Matrix</p>
+          <h2 class="scene-heading" id="skillsTitle">MY TECHNICAL ARSENAL</h2>
+          <p class="scene-lead">
+            Represented transparently with honest progression stages — Learning, Beginner, Developing, and Familiar — with no inflated scores or fabricated metrics.
+          </p>
+        </header>
+
+        <div class="skills__layout">
+          <div class="skills__radarBox" data-reveal>
+            <canvas id="skillsRadar" aria-label="Technical skill domains visualization"></canvas>
+            <div class="skills__legend">
+              <span><i style="background:#de1b1c"></i>Developing</span>
+              <span><i style="background:#f5f5f5"></i>Familiar</span>
+              <span><i style="background:#a0a0a0"></i>Learning</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="skills__tabs" id="skillsTabs" role="tablist" aria-label="Filter skill categories"></div>
+            <div class="skills__grid" id="skillsGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 06: EDUCATION -->
+    <section class="education" id="education" aria-labelledby="educationTitle">
+      <div class="scene-shell">
+        <header data-reveal>
+          <p class="scene-kicker">Scene 06 // Academic Foundation</p>
+          <h2 class="scene-heading" id="educationTitle">THE FOUNDATION</h2>
+        </header>
+
+        <div class="edu-grid" data-reveal>
+          <article class="edu-card edu-card--primary">
+            <span class="edu-card__tag">2025 – 2029 // Undergraduate</span>
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p class="edu-card__univ">Dr. A. P. J. Abdul Kalam Technical University (AKTU)</p>
+            <p class="edu-card__meta">
+              Specialization: Artificial Intelligence and Machine Learning<br>
+              Location: Lucknow, Uttar Pradesh, India<br>
+              Expected Graduation: 2029
+            </p>
+          </article>
+
+          <article class="edu-card">
+            <span class="edu-card__tag">2024 – 2025 // Completed</span>
+            <h3>Higher Secondary Education</h3>
+            <p class="edu-card__univ">UP Board</p>
+            <p class="edu-card__meta">
+              Completed higher secondary coursework (2024–2025), establishing core mathematics, physics, and computing prerequisites for B.Tech AIML.
+            </p>
+          </article>
+        </div>
+
+        <div class="edu-lists" data-reveal>
+          <div class="edu-listBox">
+            <h3>Current Learning Focus</h3>
+            <ul class="edu-list" id="eduFocusList"></ul>
+          </div>
+          <div class="edu-listBox">
+            <h3>Future Goals</h3>
+            <ul class="edu-list" id="eduGoalsList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 07: PROFESSIONAL INTERESTS -->
+    <section class="interests" id="interests" aria-labelledby="interestsTitle">
+      <div class="scene-shell">
+        <header data-reveal>
+          <p class="scene-kicker">Scene 07 // Learning Directions</p>
+          <h2 class="scene-heading" id="interestsTitle">WHAT I'M EXPLORING</h2>
+        </header>
+        <p class="interests__disclaimer">
+          Personal learning directions &amp; engineering interests — focused on growth, collaboration, and practical building.
+        </p>
+        <div class="interests__grid" id="interestsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SCENE 08: ACHIEVEMENTS & CERTIFICATIONS -->
+    <section class="milestones" id="milestones" aria-labelledby="milestonesTitle">
+      <div class="scene-shell">
+        <header data-reveal>
+          <p class="scene-kicker">Scene 08 // Verified Record</p>
+          <h2 class="scene-heading" id="milestonesTitle">MILESTONES</h2>
+        </header>
+
+        <div class="ms-pills" id="milestoneCategories"></div>
+        <div id="milestoneStage" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- SCENE 09: RESUME -->
+    <section class="resume" id="resume" aria-labelledby="resumeTitle">
+      <div class="scene-shell">
+        <header data-reveal>
+          <p class="scene-kicker">Scene 09 // Curriculum Vitae</p>
+          <h2 class="scene-heading" id="resumeTitle">MY RESUME</h2>
+        </header>
+
+        <div class="resume-sheet" data-reveal>
+          <div class="resume-sheet__top">
+            <div>
+              <h3 class="resume-sheet__name">SAHIL RAZZA</h3>
+              <p class="resume-sheet__role">
+                Aspiring AI/ML Engineer · Software Developer · B.Tech AIML Student · Lucknow, Uttar Pradesh, India
+              </p>
+              <p class="resume-sheet__note" id="resumeStatusNote">Official PDF document ready.</p>
+            </div>
+            <div class="resume-sheet__actions">
+              <button type="button" class="btn" id="resumePreviewToggle" aria-expanded="false" aria-controls="resumePreviewPanel">
+                Preview Resume Inline
+              </button>
+              <a class="btn" href="assets/documents/Sahil-Razza-Resume.pdf" target="_blank" rel="noopener noreferrer" id="resumeOpenBtn">
+                Open PDF in New Tab
+              </a>
+              <a class="btn btn--primary" href="assets/documents/Sahil-Razza-Resume.pdf" download="Sahil-Razza-Resume.pdf" id="resumeDownloadBtn">
+                Download Resume PDF
+              </a>
+            </div>
+          </div>
+
+          <div class="resume-cardMeta">
+            <div>
+              <span class="resume-cardMeta__label">Document</span>
+              <strong>Sahil-Razza-Resume.pdf</strong>
+            </div>
+            <div>
+              <span class="resume-cardMeta__label">Academic Track</span>
+              <strong>B.Tech AIML · Dr. A. P. J. Abdul Kalam Technical University (AKTU)</strong>
+            </div>
+            <div>
+              <span class="resume-cardMeta__label">Location</span>
+              <strong>Lucknow, Uttar Pradesh, India</strong>
+            </div>
+          </div>
+
+          <div class="resume-viewer" id="resumePreviewPanel" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 10: CONTACT & CINEMATIC FINALE -->
+    <footer class="fin" id="contact" aria-labelledby="contactTitle">
+      <canvas id="finStage" aria-hidden="true"></canvas>
+
+      <div class="scene-shell fin__inner">
+        <header data-reveal>
+          <p class="scene-kicker">Scene 10 // Connect</p>
+          <h2 class="scene-heading" id="contactTitle">LET'S BUILD SOMETHING MEANINGFUL.</h2>
+          <p class="scene-lead">
+            I'm always interested in learning, collaborating, and exploring meaningful opportunities in technology.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal>
+            <div class="contact-item">
+              <span class="contact-item__label">Direct Email</span>
+              <a href="mailto:sahilrazza670@gmail.com">sahilrazza670@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-item__label">Academic Affiliation &amp; Location</span>
+              <span style="display:block;font-size:14.5px;color:#f5f5f5;line-height:1.5;">
+                Dr. A. P. J. Abdul Kalam Technical University (AKTU)<br>
+                Lucknow, Uttar Pradesh, India
+              </span>
+            </div>
+            <div class="contact-socials" aria-label="Social profiles">
+              <a class="soc-btn" href="https://github.com/sahil-razza" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.13c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                GitHub
+              </a>
+              <a class="soc-btn" href="https://www.linkedin.com/in/sahil-razza-9a473a382/" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                LinkedIn
+              </a>
+              <a class="soc-btn" href="mailto:sahilrazza670@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+                Email
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate data-reveal>
+            <div class="contact-form__row">
+              <div class="field">
+                <label for="cName">Name</label>
+                <input id="cName" name="name" type="text" required autocomplete="name" placeholder="Your name">
+              </div>
+              <div class="field">
+                <label for="cEmail">Email</label>
+                <input id="cEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+              </div>
+            </div>
+            <div class="field">
+              <label for="cSubject">Subject</label>
+              <input id="cSubject" name="subject" type="text" required placeholder="Collaboration, project inquiry, or hello">
+            </div>
+            <div class="field">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="message" rows="4" required placeholder="Write your message..."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit" id="contactSubmit">Send Message</button>
+            <p class="contact-status" id="contactStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="fin__wordmarkWrap">
+          <p class="fin__wordmark" aria-hidden="true">SAHIL RAZZA</p>
+        </div>
+
+        <div class="fin__bar">
+          <span>Dr. A. P. J. Abdul Kalam Technical University (AKTU)</span>
+          <span>Lucknow, Uttar Pradesh, India</span>
+          <small>&copy; 2026 SAHIL RAZZA. All Rights Reserved.</small>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Project Detail Inspection Modal -->
+  <div class="proj-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="proj-modal__dialog">
+      <button type="button" class="proj-modal__close" id="projectModalClose" aria-label="Close project details">&times;</button>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <span aria-hidden="true">↑</span>
+    <span>Top</span>
+  </button>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
